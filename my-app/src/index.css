@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+.nav{
+  background-color: brown;
+  padding: 10px;
+  display: flex;
+  justify-content: space-around;
+
+}
+.nav a{
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+.home{
+    text-align: center;
+    
+    padding: 20px;
+    background-color: lightblue;
+}
+.contact{
+    text-align: center;
+     
+    padding: 20px;
+    background-color: lightgreen;
+}
+.about{
+    text-align: center;
+  
+    padding: 20px;
+    background-color: lightcoral;
+}
